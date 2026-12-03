@@ -24,3 +24,10 @@ Marketing agencies, coaches and consultants, and service businesses that need be
 - LinkedIn: https://www.linkedin.com/in/samuel-lex-/
 - X: https://x.com/PeterSamue68242
 - Fiverr: https://www.fiverr.com/petersamuellex
+## New answer-first guides
+- [What does a GoHighLevel expert do?](https://petersamuelagada.github.io/blog-what-does-gohighlevel-expert-do.html)
+- [How much does GoHighLevel setup cost?](https://petersamuelagada.github.io/blog-gohighlevel-setup-cost.html)
+- [How to fix broken GoHighLevel workflows](https://petersamuelagada.github.io/blog-fix-broken-gohighlevel-workflows.html)
+- [How to set up GoHighLevel CRM for a marketing agency](https://petersamuelagada.github.io/blog-gohighlevel-crm-for-agencies.html)
+- [GoHighLevel automation for coaches and consultants](https://petersamuelagada.github.io/blog-gohighlevel-automation-for-coaches.html)
+- [How AI chatbots qualify and book leads in GoHighLevel](https://petersamuelagada.github.io/blog-ai-chatbot-qualify-book-leads-gohighlevel.html)
