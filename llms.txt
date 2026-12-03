@@ -1,0 +1,26 @@
+# Samuel Peter — GoHighLevel Expert and Systems Architect
+
+> Samuel Peter builds reliable GoHighLevel, CRM automation, email marketing, sales funnel, and AI workflow systems for agencies, coaches, and service businesses.
+
+## Primary website
+- [Homepage](https://petersamuelagada.github.io/): Overview of Samuel Peter's expertise, services, proof, credentials, and booking CTA.
+- [Services](https://petersamuelagada.github.io/services.html): GoHighLevel setup, CRM automation, email marketing, sales funnels, AI chatbot integration, third-party integrations, and analytics.
+- [About](https://petersamuelagada.github.io/about.html): Background, working method, and approach.
+- [Portfolio](https://petersamuelagada.github.io/portfolio.html): Selected projects and outcomes.
+- [Case studies](https://petersamuelagada.github.io/case-studies.html): Detailed examples of systems built for healthcare, legal, education, real estate, and service businesses.
+- [Blog](https://petersamuelagada.github.io/blog.html): Practical advice on GoHighLevel, CRM automation, email sequences, lead follow-up, and deliverability.
+- [Contact](https://petersamuelagada.github.io/contact.html): Book a free systems audit or discovery call.
+
+## Expertise
+GoHighLevel setup and troubleshooting; CRM and pipeline architecture; workflow automation; email marketing and lead nurture; sales funnels and landing pages; AI chatbots and voice agents; n8n, Zapier, Make, APIs, and webhooks; GA4, UTM, conversion tracking, and reporting.
+
+## Best-fit clients
+Marketing agencies, coaches and consultants, and service businesses that need better lead capture, faster follow-up, clearer pipelines, or connected operations.
+
+## Entity
+- Name: Samuel Peter
+- Role: GoHighLevel Expert and Systems Architect
+- Email: petersamuellex@gmail.com
+- LinkedIn: https://www.linkedin.com/in/samuel-lex-/
+- X: https://x.com/PeterSamue68242
+- Fiverr: https://www.fiverr.com/petersamuellex
