@@ -52,7 +52,8 @@
     .author-box p { margin: 0; font-size: 0.9rem; }
     .back-link { display: inline-flex; align-items: center; gap: 0.5rem; color: var(--primary); font-weight: 600; text-decoration: none; margin-bottom: 2rem; }
     .back-link:hover { text-decoration: underline; }
-    .comparison-table { width: 100%; border-collapse: collapse; margin: 2rem 0; }
+    .comparison-table-wrap { width: 100%; overflow-x: auto; margin: 2rem 0; }
+    .comparison-table { width: 100%; min-width: 620px; border-collapse: collapse; }
     .comparison-table th { background: var(--primary); color: white; padding: 1rem; text-align: left; }
     .comparison-table td { padding: 0.9rem 1rem; border-bottom: 1px solid #E5E7EB; color: var(--text-muted); }
     .comparison-table tr:nth-child(even) td { background: #F8FAFF; }
@@ -218,6 +219,7 @@ footer.footer-consistent *,footer.footer-consistent *::before,footer.footer-cons
 <p>The businesses you compete with in the US and UK are increasingly using automation tools. If they respond to a shared lead in 2 minutes and you respond in 2 days, you're losing deals not because of price or quality — but because of speed. Automation levels the playing field.</p>
 </div>
 <h2>Manual vs Automated: A Real Comparison</h2>
+<div class="comparison-table-wrap" role="region" aria-label="Manual versus automated CRM comparison" tabindex="0">
 <table class="comparison-table">
 <thead><tr><th>Task</th><th>Manual</th><th>Automated</th></tr></thead>
 <tbody>
@@ -229,6 +231,7 @@ footer.footer-consistent *,footer.footer-consistent *::before,footer.footer-cons
 <tr><td>Appointment booking</td><td class="cross">Back and forth emails</td><td class="check">Self-booking calendar</td></tr>
 </tbody>
 </table>
+</div>
 <h2>Where to Start</h2>
 <p>If you're new to CRM automation, the best place to start is with the basics: a lead capture form connected to a CRM, an instant follow-up sequence, and a clear pipeline with defined stages. Get those three things working and you'll immediately notice the difference.</p>
 <p>If you're already using a CRM like GoHighLevel but it's not performing the way it should — messy pipelines, broken workflows, low open rates — the issue is almost always in the setup, not the tool itself.</p>
