@@ -505,3 +505,13 @@ a { text-decoration: none; color: inherit; }
   .btn-primary.large, .btn-white.large { padding: 0.8rem 1.5rem; font-size: 0.9rem; }
   #sp-chat-window { height: 420px; }
 }
+
+
+/* Real project evidence used in blog articles */
+.blog-proof-figure { margin: 32px 0 38px; padding: 14px; background: #fff; border: 1px solid var(--line, #dce2ee); box-shadow: 0 12px 28px rgba(16, 27, 53, .08); }
+.blog-proof-figure img { display: block; width: 100%; height: auto; max-height: 520px; object-fit: contain; border-radius: 2px; }
+.blog-proof-figure figcaption { margin: 12px 4px 2px; color: #657187; font-size: 13px; line-height: 1.5; }
+.blog-img { overflow: hidden; position: relative; }
+.blog-img img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .35s ease; }
+.blog-card:hover .blog-img img { transform: scale(1.03); }
+@media (max-width: 640px) { .blog-proof-figure { margin: 26px 0 32px; padding: 9px; } .blog-proof-figure img { max-height: 360px; } }
