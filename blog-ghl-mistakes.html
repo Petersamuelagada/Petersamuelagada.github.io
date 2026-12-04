@@ -43,7 +43,7 @@
     .blog-content ul li { color: var(--text-muted); line-height: 1.8; margin-bottom: 0.5rem; font-size: 1.05rem; }
     .mistake-card { background: #F8FAFF; border-left: 4px solid var(--primary); border-radius: 8px; padding: 1.5rem 2rem; margin: 2rem 0; }
     .mistake-card .number { font-size: 2rem; font-weight: 800; color: var(--primary); opacity: 1; }
-    .mistake-card h3 { margin-top: 0.3rem; color: var(--text-dark); }
+    .mistake-card h3, .mistake-card h2 { margin-top: 0.3rem; color: var(--text-dark); }
     .cta-box { background: var(--primary); border-radius: 16px; padding: 2.5rem; text-align: center; margin: 3rem 0; }
     .cta-box h3 { color: white; font-size: 1.5rem; margin-bottom: 0.8rem; }
     .cta-box p { color: rgba(255,255,255,0.85); margin-bottom: 1.5rem; }
@@ -148,8 +148,8 @@ footer.footer-consistent *,footer.footer-consistent *::before,footer.footer-cons
 .footer-consistent .footer-social-links{margin-top:18px}
 .footer-consistent .footer-social-links span{margin-bottom:8px;color:#a5bcff;font-size:9px;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
 .footer-consistent .footer-social-links a{display:inline-block;margin:0 16px 0 0;color:#b7c2d8}
-.footer-consistent .footer-bottom{display:flex;justify-content:space-between;gap:20px;margin-top:50px;padding:18px 0;border-top:1px solid rgba(255,255,255,.1);color:#75839e;font-size:10px}
-.footer-consistent .footer-bottom span{margin:0;color:#75839e;font-size:10px}
+.footer-consistent .footer-bottom{display:flex;justify-content:space-between;gap:20px;margin-top:50px;padding:18px 0;border-top:1px solid rgba(255,255,255,.1);color:#9aaac4;font-size:10px}
+.footer-consistent .footer-bottom span{margin:0;color:#9aaac4;font-size:10px}
 @media(max-width:800px){.footer-consistent .footer-grid{grid-template-columns:1fr 1fr;gap:34px 20px}.footer-consistent .footer-grid>div:first-child{grid-column:1/-1}.footer-consistent .footer-grid>div:last-child{grid-column:auto}}
 @media(max-width:520px){.footer-consistent .footer-grid{grid-template-columns:1fr;gap:25px}.footer-consistent .footer-grid>div:first-child{grid-column:auto}.footer-consistent .footer-bottom{flex-direction:column;gap:6px}}
 </style>
@@ -177,31 +177,31 @@ footer.footer-consistent *,footer.footer-consistent *::before,footer.footer-cons
 <p>The frustrating part? Most of these are easy to fix once you know what to look for. Here are the 5 most common GoHighLevel mistakes I see, and exactly how to fix them.</p>
 <div class="mistake-card">
 <div class="number">01</div>
-<h3>No Follow-Up Automation After Lead Opt-In</h3>
+<h2>No Follow-Up Automation After Lead Opt-In</h2>
 <p>This is the #1 mistake. A lead fills out your form or books a call — and nothing happens automatically. No confirmation email. No follow-up text. No nurture sequence. They just sit in your CRM going cold.</p>
 <p><strong>The Fix:</strong> Build a simple 3-step automation triggered immediately when a lead opts in: (1) instant SMS confirmation, (2) email with what to expect, (3) follow-up text 24 hours later if they haven't responded. This alone can increase your show-up rate by 40–60%.</p>
 </div>
 <div class="mistake-card">
 <div class="number">02</div>
-<h3>Pipeline Stages That Don't Match Your Sales Process</h3>
+<h2>Pipeline Stages That Don't Match Your Sales Process</h2>
 <p>Most people set up GHL with the default pipeline stages and never customize them. The result? Your team doesn't know what action to take at each stage, leads get stuck, and deals fall through the cracks.</p>
 <p><strong>The Fix:</strong> Map your actual sales process first — every step from first contact to closed deal. Then build your GHL pipeline to match it exactly. Each stage should have a clear definition and a clear next action. Automations should fire when a lead moves from one stage to the next.</p>
 </div>
 <div class="mistake-card">
 <div class="number">03</div>
-<h3>Emails Landing in Spam Due to Poor Setup</h3>
+<h2>Emails Landing in Spam Due to Poor Setup</h2>
 <p>If you haven't configured your domain's DNS records properly — specifically SPF, DKIM, and DMARC — your GoHighLevel emails are likely landing in spam. You could be sending beautiful campaigns that nobody ever reads.</p>
 <p><strong>The Fix:</strong> Log into your domain registrar (GoDaddy, Namecheap, etc.) and add the proper DNS records that GHL provides in the settings. Then use a tool like mail-tester.com to check your spam score before sending any campaign. A properly configured domain can take your open rates from 8% to 35%+.</p>
 </div>
 <div class="mistake-card">
 <div class="number">04</div>
-<h3>Broken Workflows With No Error Handling</h3>
+<h2>Broken Workflows With No Error Handling</h2>
 <p>GoHighLevel workflows are powerful but fragile if not set up correctly. I regularly audit accounts where workflows are firing at the wrong time, sending duplicate messages, or failing silently because a condition is broken.</p>
 <p><strong>The Fix:</strong> Audit every active workflow in your account. Check the history/logs to see if they're firing correctly. Add wait steps and conditions to prevent duplicate messages. Set up a simple test lead to run through every workflow before it goes live.</p>
 </div>
 <div class="mistake-card">
 <div class="number">05</div>
-<h3>Not Using the Conversation Inbox Properly</h3>
+<h2>Not Using the Conversation Inbox Properly</h2>
 <p>GHL's unified inbox is one of its best features — it combines SMS, email, Facebook, Instagram, and live chat in one place. But most businesses either ignore it completely or don't have it properly connected to their channels.</p>
 <p><strong>The Fix:</strong> Connect all your communication channels to the GHL inbox. Set up auto-responses for after-hours messages. Assign conversations to specific team members. Use the AI conversation assistant to qualify leads automatically before a human takes over.</p>
 </div>
