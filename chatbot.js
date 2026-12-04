@@ -382,6 +382,14 @@
   const msgs = document.getElementById('sp-msgs');
   const input = document.getElementById('sp-input');
   const quick = document.getElementById('sp-quick');
+  const siteMenuButton = document.getElementById('siteMenuButton');
+  const siteMobile = document.getElementById('siteMobile');
+
+  if (siteMenuButton && siteMobile) {
+    siteMenuButton.addEventListener('click', () => {
+      if (win.classList.contains('open')) win.classList.remove('open');
+    });
+  }
 
   const quickList = [
     'What services do you offer?',
@@ -434,17 +442,30 @@
   }
 
   function openChat() {
-    win.classList.add('open');
-    const n = document.getElementById('sp-notif');
-    if (n) n.remove();
-    if (msgs.children.length === 0) {
-      const hour = new Date().getHours();
-      const g = hour < 12 ? 'Good morning! 🌅' : hour < 17 ? 'Good afternoon! ☀️' : 'Good evening! 🌙';
-      setTimeout(() => {
-        addMsg(`${g} I'm Samuel's AI Assistant!\n\nI can answer questions about his services, pricing, experience, tools, results and more.\n\nWhat would you like to know? 👇`, 'bot');
-        showQuick();
-      }, 400);
+    const menuWasOpen = siteMobile && siteMobile.classList.contains('open');
+    if (menuWasOpen) {
+      siteMobile.classList.remove('open');
+      if (siteMenuButton) {
+        siteMenuButton.setAttribute('aria-expanded', 'false');
+        siteMenuButton.setAttribute('aria-label', 'Open menu');
+        siteMenuButton.textContent = '☰';
+      }
     }
+    const showChat = () => {
+      win.classList.add('open');
+      const n = document.getElementById('sp-notif');
+      if (n) n.remove();
+      if (msgs.children.length === 0) {
+        const hour = new Date().getHours();
+        const g = hour < 12 ? 'Good morning! 🌅' : hour < 17 ? 'Good afternoon! ☀️' : 'Good evening! 🌙';
+        setTimeout(() => {
+          addMsg(`${g} I'm Samuel's AI Assistant!\n\nI can answer questions about his services, pricing, experience, tools, results and more.\n\nWhat would you like to know? 👇`, 'bot');
+          showQuick();
+        }, 400);
+      }
+    };
+    if (menuWasOpen) setTimeout(showChat, 260);
+    else showChat();
   }
 
   document.getElementById('sp-chat-btn').onclick = openChat;
