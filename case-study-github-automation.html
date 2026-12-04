@@ -144,5 +144,6 @@ footer.footer-consistent *,footer.footer-consistent *::before,footer.footer-cons
 <script>
     const menuToggle=document.getElementById('siteMenuButton');const mobileMenu=document.getElementById('siteMobile');menuToggle.addEventListener('click',()=>{const open=mobileMenu.classList.toggle('open');menuToggle.textContent=open?'×':'☰';menuToggle.setAttribute('aria-expanded',open)});if(!matchMedia('(prefers-reduced-motion: reduce)').matches){const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}}),{threshold:.12});document.querySelectorAll('.reveal').forEach(item=>observer.observe(item));}else{document.querySelectorAll('.reveal').forEach(item=>item.classList.add('visible'));}
   </script>
+  <script src="chatbot.js"></script>
 </body>
 </html>

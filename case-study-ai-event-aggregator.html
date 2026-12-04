@@ -141,5 +141,6 @@ footer.footer-consistent *,footer.footer-consistent *::before,footer.footer-cons
 <script>
     const menuButton=document.getElementById('siteMenuButton'),mobileMenu=document.getElementById('siteMobile');menuButton.addEventListener('click',()=>{const open=mobileMenu.classList.toggle('open');menuButton.setAttribute('aria-expanded',String(open));menuButton.textContent=open?'×':'☰'});mobileMenu.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{mobileMenu.classList.remove('open');menuButton.setAttribute('aria-expanded','false');menuButton.textContent='☰'}));if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}}),{threshold:.13});document.querySelectorAll('.reveal').forEach((item,index)=>{item.style.setProperty('--delay',`${Math.min(index%3*65,130)}ms`);observer.observe(item)})}else{document.querySelectorAll('.reveal').forEach(item=>item.classList.add('visible'))}
   </script>
+  <script src="chatbot.js"></script>
 </body>
 </html>

@@ -210,5 +210,6 @@ footer.footer-consistent *,footer.footer-consistent *::before,footer.footer-cons
     const leads=document.getElementById('leads'),value=document.getElementById('value'),rate=document.getElementById('rate'),leakValue=document.getElementById('leakValue');function updateLeak(){const l=Math.max(0,Number(leads.value)||0),v=Math.max(0,Number(value.value)||0),r=Math.min(100,Math.max(0,Number(rate.value)||0));const loss=l*v*(r/100)*.3;leakValue.textContent=new Intl.NumberFormat('en-US',{style:'currency',currency:'USD',maximumFractionDigits:0}).format(loss)}[leads,value,rate].forEach(x=>x.addEventListener('input',updateLeak));updateLeak();
     if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}}),{threshold:.13});document.querySelectorAll('.reveal').forEach((element,index)=>{element.style.setProperty('--reveal-delay',`${Math.min((index%3)*55,110)}ms`);observer.observe(element)})}else{document.querySelectorAll('.reveal').forEach(element=>element.classList.add('visible'))}
   </script>
+  <script src="chatbot.js"></script>
 </body>
 </html>
