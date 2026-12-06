@@ -493,7 +493,7 @@
       <strong>${g}</strong><br/>
       👋 I'm Samuel's AI Assistant!<br/>
       Ask me anything about his services — I reply instantly! 💬
-      <div style="margin-top:0.6rem;color:#1B4FD8;font-weight:700;font-size:0.78rem;">Click to chat →</div>
+      <div style="margin-top:0.6rem;color:#173eb6;font-weight:700;font-size:0.78rem;">Click to chat →</div>
     `;
     bubble.onclick = (e) => {
       if (e.target.tagName !== 'BUTTON') { bubble.remove(); openChat(); }
