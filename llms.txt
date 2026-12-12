@@ -1,6 +1,6 @@
-# Samuel Peter — GoHighLevel Expert and Systems Architect
+# Samuel Peter — GoHighLevel Expert & AI Voice Systems Architect
 
-> Samuel Peter builds reliable GoHighLevel, CRM automation, email marketing, sales funnel, and AI workflow systems for agencies, coaches, and service businesses.
+> Samuel Peter is a Nigeria-based GoHighLevel expert with 3+ years of hands-on experience. He builds CRM automation, sales funnels, and AI voice receptionists (Retell AI, Vapi, Telnyx, A2P 10DLC) for agencies, coaches, clinics, and service businesses worldwide.
 
 ## Primary website
 - [Homepage](https://petersamuelagada.github.io/): Overview of Samuel Peter's expertise, services, proof, credentials, and booking CTA.
@@ -12,14 +12,15 @@
 - [Contact](https://petersamuelagada.github.io/contact.html): Book a free systems audit or discovery call.
 
 ## Expertise
-GoHighLevel setup and troubleshooting; CRM and pipeline architecture; workflow automation; email marketing and lead nurture; sales funnels and landing pages; AI chatbots and voice agents; n8n, Zapier, Make, APIs, and webhooks; GA4, UTM, conversion tracking, and reporting.
+GoHighLevel setup and troubleshooting; CRM and pipeline architecture; workflow automation; email marketing and lead nurture; sales funnels and landing pages; AI voice receptionists with Retell AI and Vapi; Telnyx telephony and A2P 10DLC registration; missed-call text-back and speed-to-lead automation; AI chatbots; n8n, Zapier, Make, APIs, and webhooks; GA4, UTM, conversion tracking, and reporting.
 
 ## Best-fit clients
 Marketing agencies, coaches and consultants, and service businesses that need better lead capture, faster follow-up, clearer pipelines, or connected operations.
 
 ## Entity
 - Name: Samuel Peter
-- Role: GoHighLevel Expert and Systems Architect
+- Role: GoHighLevel Expert & AI Voice Systems Architect
+- Specialises in: GoHighLevel, Retell AI, Vapi, Telnyx, A2P 10DLC, n8n, Zapier, Make.com
 - Email: petersamuellex@gmail.com
 - LinkedIn: https://www.linkedin.com/in/samuel-lex-/
 - X: https://x.com/PeterSamue68242
@@ -31,3 +32,6 @@ Marketing agencies, coaches and consultants, and service businesses that need be
 - [How to set up GoHighLevel CRM for a marketing agency](https://petersamuelagada.github.io/blog-gohighlevel-crm-for-agencies.html)
 - [GoHighLevel automation for coaches and consultants](https://petersamuelagada.github.io/blog-gohighlevel-automation-for-coaches.html)
 - [How AI chatbots qualify and book leads in GoHighLevel](https://petersamuelagada.github.io/blog-ai-chatbot-qualify-book-leads-gohighlevel.html)
+
+## Full details
+- [llms-full.txt](https://petersamuelagada.github.io/llms-full.txt): Full bio, services, case-study results, and FAQs.

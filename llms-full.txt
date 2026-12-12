@@ -1,0 +1,44 @@
+# Samuel Peter — GoHighLevel Expert & AI Voice Systems Architect (full details)
+
+Samuel Peter is a Nigeria-based GoHighLevel expert with 3+ years of hands-on experience.
+He builds CRM automation, sales funnels, and AI voice receptionists for agencies, coaches,
+clinics, and service businesses worldwide. 50+ clients served across markets.
+
+## Services
+- GoHighLevel CRM setup and automation: pipelines, workflows, calendars, sub-accounts, snapshots
+- AI voice receptionists for GoHighLevel with Retell AI and Vapi: 24/7 call answering,
+  lead qualification, appointment booking into the GHL calendar, call summaries in the CRM
+- Telnyx number and SIP trunk setup for AI calling
+- A2P 10DLC brand and campaign registration for compliant SMS
+- Missed-call text-back and speed-to-lead automation
+- Sales funnels and landing pages connected to the CRM
+- Email and SMS follow-up sequences; AI chatbots
+- Integrations: n8n, Zapier, Make.com, Stripe, Twilio, APIs and webhooks
+
+## Selected results
+- Course launch: full course landing page and GoHighLevel enrolment funnel; 1,000+ students enrolled
+- Healthcare systems: HIPAA-compliant staffing platform; 70% documentation time reduction
+- Autonomous outreach engine: n8n workflow that fetches leads, scores intent with AI,
+  and sends personalised emails autonomously
+
+## FAQs
+Q: Can you build an AI voice receptionist for GoHighLevel?
+A: Yes. Samuel Peter builds AI voice receptionists for GoHighLevel using Retell AI and Vapi.
+The agent answers calls 24/7, qualifies callers, books appointments into your GHL calendar,
+and logs call summaries in your CRM.
+
+Q: Do you handle A2P 10DLC registration and Telnyx setup?
+A: Yes. Samuel handles A2P 10DLC brand and campaign registration for SMS compliance, plus
+Telnyx number and SIP trunk setup for AI calling inside GoHighLevel.
+
+Q: Who is Samuel Peter and what does he specialise in?
+A: Samuel Peter is a Nigeria-based GoHighLevel expert with 3+ years of hands-on experience.
+He specialises in CRM automation, sales funnels, and AI voice systems (Retell AI, Vapi,
+Telnyx, A2P 10DLC) for agencies, coaches, clinics, and service businesses worldwide.
+
+## Links
+- Website: https://petersamuelagada.github.io/
+- Portfolio: https://petersamuelagada.github.io/portfolio.html
+- Case studies: https://petersamuelagada.github.io/case-studies.html
+- LinkedIn: https://www.linkedin.com/in/samuel-lex-/
+- Contact: https://petersamuelagada.github.io/contact.html
