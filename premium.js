@@ -30,30 +30,6 @@ if("IntersectionObserver" in window){
   input.addEventListener("input",function(){range.value=input.value;});
 });
 
-/* AI receptionist call demo */
-var call=document.querySelector(".sp-call");
-if(call){
-  var btn=call.querySelector(".sp-play"),box=call.querySelector(".sp-transcript"),timer=null;
-  var lines=[
-    "<p><b>AI Receptionist:</b> Thanks for calling Bright Smiles Dental, this is Ava. How can I help?</p>",
-    "<p><b>Caller:</b> Hi, I need a cleaning — do you have anything this week?</p>",
-    "<p><b>AI Receptionist:</b> We have Thursday at 10:30 AM or Friday at 2:00 PM. Which works for you?</p>",
-    "<p><b>Caller:</b> Thursday 10:30 is perfect.</p>",
-    "<p><b>AI Receptionist:</b> Booked. I have sent a confirmation text with the details. See you Thursday!</p>"
-  ];
-  btn.addEventListener("click",function(){
-    if(call.classList.contains("playing"))return;
-    call.classList.remove("done");call.classList.add("playing");
-    btn.textContent="Call playing…";box.innerHTML="";var i=0;
-    function next(){
-      if(i<lines.length){box.innerHTML+=lines[i++];timer=setTimeout(next,1900);}
-      else{call.classList.remove("playing");call.classList.add("done");
-        btn.innerHTML="▶ Play the call again";}
-    }
-    next();
-  });
-}
-
 /* Testimonial video: pause when scrolled away */
 var vid=document.querySelector(".sp-video-frame video");
 if(vid&&"IntersectionObserver" in window){
