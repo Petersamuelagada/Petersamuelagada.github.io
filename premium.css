@@ -177,3 +177,69 @@ body{overflow-x:hidden}
   .sp-stickybar .sp-sb-alt{border:1px solid rgba(255,255,255,.35);color:#fff}
   body{padding-bottom:86px}
 }
+
+/* ---------- Portfolio page premium upgrade (2026-12-19) ---------- */
+body.sp-portfolio{font-family:"Manrope","DM Sans",Arial,sans-serif;background:#fbfcff}
+body.sp-portfolio .wrap{width:min(1240px,calc(100% - 48px))}
+body.sp-portfolio .hero{padding:92px 0 96px;background:linear-gradient(135deg,#fff 30%,#eef3ff)}
+body.sp-portfolio h1{font-size:clamp(60px,7vw,92px)}
+body.sp-portfolio .hero-copy>p:not(.eyebrow){font-size:18px;line-height:1.75}
+body.sp-portfolio .hero .cta{padding:16px 30px;font-size:14px;box-shadow:0 16px 32px rgba(38,88,219,.3)}
+body.sp-portfolio .hero-proof b{font-family:"Playfair Display",serif;font-size:22px;color:var(--sp-navy)}
+body.sp-portfolio .hero-proof span{font-size:12px}
+body.sp-portfolio .shot{border-radius:22px;border-width:6px;box-shadow:0 30px 60px rgba(15,26,53,.22)}
+body.sp-portfolio .real{border-radius:999px;padding:11px 16px;font-size:10px}
+body.sp-portfolio .stats{background:linear-gradient(120deg,var(--sp-navy),#16305f 60%,var(--sp-blue-dark))}
+body.sp-portfolio .stat strong{font-size:40px;color:var(--sp-lime)}
+body.sp-portfolio .stat span{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#c9d6f2}
+body.sp-portfolio .section{padding:104px 0}
+body.sp-portfolio .feature{background:linear-gradient(180deg,#f5f8ff,#fff)}
+body.sp-portfolio .feature-main,body.sp-portfolio .feature-small{border-radius:28px;box-shadow:0 30px 60px rgba(15,26,53,.2)}
+body.sp-portfolio .feature-copy h3{font-size:clamp(38px,4.4vw,56px)}
+body.sp-portfolio .feature-copy p{font-size:15px}
+body.sp-portfolio .feature-actions a{border:0;background:var(--sp-lime);color:var(--sp-navy);padding:12px 22px;border-radius:999px;font-size:13px;font-weight:800}
+body.sp-portfolio .feature-actions button{border:1px solid rgba(255,255,255,.45);padding:11px 20px;border-radius:999px;font-size:13px;cursor:pointer}
+body.sp-portfolio .explorer{top:82px;padding:18px 0;background:rgba(255,255,255,.88);box-shadow:0 14px 34px rgba(15,26,53,.07)}
+body.sp-portfolio .filters{gap:10px}
+body.sp-portfolio .filters button{min-height:44px;padding:0 20px;border-radius:999px;font-size:13px;font-weight:800;cursor:pointer}
+body.sp-portfolio .filters button.active{background:var(--sp-navy);border-color:var(--sp-navy);box-shadow:0 12px 24px rgba(15,26,53,.25)}
+body.sp-portfolio .filters button b{background:rgba(38,88,219,.12);border-radius:999px;padding:2px 8px;margin-left:7px}
+body.sp-portfolio .filters button.active b{background:rgba(215,231,80,.25);color:var(--sp-lime)}
+body.sp-portfolio .search input{width:280px;min-height:46px;border-radius:999px;font-size:13px;padding-left:38px}
+body.sp-portfolio .search:before{left:15px;top:10px}
+body.sp-portfolio .chapter{padding:52px 0 34px}
+body.sp-portfolio .chapter-head h2{font-size:clamp(40px,4.6vw,58px)}
+body.sp-portfolio .chapter-head p{font-size:15px}
+body.sp-portfolio .project-grid{gap:26px}
+body.sp-portfolio .card{border-radius:24px;border-color:#e2e9f4;box-shadow:0 10px 28px rgba(15,26,53,.06)}
+body.sp-portfolio .card:hover{transform:translateY(-8px);box-shadow:0 30px 56px rgba(15,26,53,.16);border-color:#c9d8f5}
+body.sp-portfolio .card-media{position:relative;overflow:hidden}
+body.sp-portfolio .card-media img{height:240px}
+body.sp-portfolio .card:hover .card-media img{transform:scale(1.06)}
+body.sp-portfolio .card-pill{position:absolute;left:16px;top:16px;max-width:calc(100% - 32px);padding:8px 14px;border-radius:999px;background:rgba(15,26,53,.86);backdrop-filter:blur(8px);color:#fff;font-size:10px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+body.sp-portfolio .card .body{padding:26px}
+body.sp-portfolio .card .meta{display:none}
+body.sp-portfolio .card h3{font-size:28px;min-height:56px;margin:0 0 12px}
+body.sp-portfolio .card .body>p{font-size:14px;line-height:1.65}
+body.sp-portfolio .card .result{border-top:0;padding-top:16px}
+body.sp-portfolio .card .result strong{background:#f0f5ff;border:1px solid #d7e3fb;border-radius:14px;padding:9px 14px;font-size:22px}
+body.sp-portfolio .card .result span{font-size:10px}
+body.sp-portfolio .card-actions{gap:10px;margin-top:18px}
+body.sp-portfolio .quick,body.sp-portfolio .case-link{min-height:46px;border-radius:999px;font-size:12px;cursor:pointer}
+body.sp-portfolio .case-link{background:var(--sp-navy)}
+body.sp-portfolio .case-link:hover{background:var(--sp-blue)}
+body.sp-portfolio .proof{background:linear-gradient(135deg,var(--sp-navy),#173264)}
+body.sp-portfolio .guide-option{border-radius:20px;min-height:118px}
+body.sp-portfolio .guide-message{border-radius:0 16px 16px 0}
+body.sp-portfolio .sp-portfolio-pricing{padding-top:20px}
+body.sp-portfolio .contact-box{border-radius:32px;background:linear-gradient(125deg,var(--sp-navy),#173264 60%,var(--sp-blue-dark));padding:72px}
+body.sp-portfolio .contact-box .cta{background:var(--sp-lime);color:var(--sp-navy);padding:16px 30px;font-size:14px}
+body.sp-portfolio .modal-card{border-radius:26px;overflow:hidden}
+@media(max-width:680px){
+  body.sp-portfolio .hero{padding:60px 0 72px}
+  body.sp-portfolio .explorer{top:68px}
+  body.sp-portfolio .search input{width:100%}
+  body.sp-portfolio .card-media img{height:230px}
+  body.sp-portfolio .contact-box{padding:48px 26px}
+  body.sp-portfolio .stat strong{font-size:32px}
+}
