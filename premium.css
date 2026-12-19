@@ -1,9 +1,11 @@
 /* Samuel Peter — premium upgrade layer (approved mockup, 2026-12-19)
    Same structure/colours as the existing site: light bg, navy, royal blue,
    lime accent, Playfair headlines. Loaded after each page's inline styles. */
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&display=swap");
 :root{--sp-navy:#0f1a35;--sp-blue:#2658db;--sp-blue-dark:#1945ba;--sp-lime:#d7e750;--sp-ink:#10172b;--sp-muted:#647188;--sp-line:#dce4ef}
 html{scroll-behavior:smooth}
-body{overflow-x:hidden}
+body{overflow-x:hidden;font-family:"Manrope","DM Sans",Arial,sans-serif}
+h1,h2{font-family:"Playfair Display",Georgia,serif}
 ::selection{background:var(--sp-lime);color:var(--sp-navy)}
 
 /* ---------- Glass sticky nav + pill buttons ---------- */
