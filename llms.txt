@@ -33,5 +33,27 @@ Marketing agencies, coaches and consultants, and service businesses that need be
 - [GoHighLevel automation for coaches and consultants](https://petersamuelagada.github.io/blog-gohighlevel-automation-for-coaches.html)
 - [How AI chatbots qualify and book leads in GoHighLevel](https://petersamuelagada.github.io/blog-ai-chatbot-qualify-book-leads-gohighlevel.html)
 
+## New guides (December 2026)
+- [How much does an AI receptionist cost for a small business?](https://petersamuelagada.github.io/blog-ai-receptionist-cost-small-business.html)
+- [Retell AI vs Vapi: which is better for AI voice agents?](https://petersamuelagada.github.io/blog-retell-vs-vapi-ai-voice-agent.html)
+- [Why was my A2P 10DLC campaign rejected and how do I fix it?](https://petersamuelagada.github.io/blog-a2p-10dlc-rejected-how-to-fix.html)
+- [How do you set up missed call text back in GoHighLevel?](https://petersamuelagada.github.io/blog-missed-call-text-back-gohighlevel.html)
+- [What is speed to lead and how do you automate it in GoHighLevel?](https://petersamuelagada.github.io/blog-speed-to-lead-automation-gohighlevel.html)
+- [GoHighLevel vs HubSpot: Which Is Better for a Small Business?](https://petersamuelagada.github.io/blog-gohighlevel-vs-hubspot-small-business.html)
+- [GoHighLevel vs ClickFunnels: Which Should You Choose?](https://petersamuelagada.github.io/blog-gohighlevel-vs-clickfunnels.html)
+- [How Do You Reduce Appointment No-Shows With Automated Reminders?](https://petersamuelagada.github.io/blog-reduce-appointment-no-shows-reminders.html)
+- [How Do You Automate Google Review Requests in GoHighLevel?](https://petersamuelagada.github.io/blog-google-review-automation-gohighlevel.html)
+- [How Does GoHighLevel SaaS Mode Work, and What Should Agencies Charge?](https://petersamuelagada.github.io/blog-gohighlevel-saas-mode-agency-pricing.html)
+- [How Do I Migrate From ClickFunnels or HubSpot to GoHighLevel Without Losing Leads?](https://petersamuelagada.github.io/blog-migrate-to-gohighlevel-checklist.html)
+- [How Much Does a GoHighLevel Funnel Cost to Build?](https://petersamuelagada.github.io/blog-gohighlevel-funnel-cost.html)
+- [How Can HVAC and Plumbing Companies Use an AI Voice Agent?](https://petersamuelagada.github.io/blog-ai-voice-agent-home-services-hvac-plumbing.html)
+- [Is an AI Receptionist Good for Dental and Medical Clinics?](https://petersamuelagada.github.io/blog-ai-receptionist-dental-medical-clinics.html)
+- [How Do Real Estate Agents Automate Lead Follow-Up in GoHighLevel?](https://petersamuelagada.github.io/blog-gohighlevel-real-estate-lead-follow-up.html)
+- [How do I set up a membership course in GoHighLevel?](https://petersamuelagada.github.io/blog-gohighlevel-membership-course-setup.html)
+- [How do I fix GoHighLevel emails going to spam with SPF, DKIM and DMARC?](https://petersamuelagada.github.io/blog-gohighlevel-email-deliverability-spf-dkim-dmarc.html)
+- [What SMS opt-in and compliance rules apply in GoHighLevel?](https://petersamuelagada.github.io/blog-sms-marketing-compliance-opt-in-gohighlevel.html)
+- [What GoHighLevel automations should every business set up first?](https://petersamuelagada.github.io/blog-10-gohighlevel-automations-every-business.html)
+- [Should I hire a GoHighLevel expert, DIY, or use an agency?](https://petersamuelagada.github.io/blog-hire-gohighlevel-expert-vs-diy-vs-agency.html)
+
 ## Full details
 - [llms-full.txt](https://petersamuelagada.github.io/llms-full.txt): Full bio, services, case-study results, and FAQs.
