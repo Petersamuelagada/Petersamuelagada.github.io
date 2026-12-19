@@ -248,3 +248,26 @@ body.sp-portfolio .modal-card{border-radius:26px;overflow:hidden}
   body.sp-portfolio .contact-box{padding:48px 26px}
   body.sp-portfolio .stat strong{font-size:32px}
 }
+
+/* ---------- WhatsApp button + trust upgrades (2026-12-19) ---------- */
+.sp-whatsapp{position:fixed;left:24px;bottom:24px;z-index:940;display:flex;align-items:center;gap:0;height:56px;padding:0 14px;border-radius:999px;background:#25d366;color:#fff!important;box-shadow:0 16px 36px rgba(18,140,80,.42);text-decoration:none!important;transition:transform .2s ease,box-shadow .2s ease}
+.sp-whatsapp:hover,.sp-whatsapp:focus-visible{transform:translateY(-2px);box-shadow:0 20px 42px rgba(18,140,80,.5);outline:3px solid rgba(37,211,102,.35);outline-offset:2px}
+.sp-whatsapp svg{width:30px;height:30px;flex:0 0 auto;fill:#fff}
+.sp-whatsapp .sp-wa-label{max-width:0;overflow:hidden;white-space:nowrap;font-size:14px;font-weight:900;opacity:0;transition:max-width .28s ease,opacity .2s ease,margin .28s ease}
+.sp-whatsapp:hover .sp-wa-label,.sp-whatsapp:focus-visible .sp-wa-label{max-width:170px;opacity:1;margin-left:10px}
+.sp-whatsapp:before{content:"";position:absolute;inset:0;border-radius:999px;box-shadow:0 0 0 0 rgba(37,211,102,.45);animation:spWaPulse 2.6s ease-out infinite;pointer-events:none}
+@keyframes spWaPulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.45)}70%{box-shadow:0 0 0 16px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
+@media(prefers-reduced-motion:reduce){.sp-whatsapp:before{animation:none}.sp-whatsapp{transition:none}}
+.sp-footer-trust{display:flex;flex-wrap:wrap;gap:10px 26px;align-items:center;border-top:1px solid rgba(255,255,255,.1);padding:20px 0 4px;font-size:13px;font-weight:800;color:#dbe5f7;position:relative;z-index:1}
+.sp-footer-trust span{display:inline-flex;align-items:center;gap:8px}
+.sp-footer-trust span:before{content:"✓";color:var(--sp-lime);font-weight:900}
+.sp-privacy-note{margin:14px 0 0;font-size:13px;color:#5b6b8c;text-align:center}
+.sp-privacy-note b{color:var(--sp-navy)}
+.sp-industries{padding:26px 0 6px;text-align:center}
+.sp-industries p{margin:0;font-size:13px;letter-spacing:.06em;text-transform:uppercase;font-weight:800;color:#7a89a8}
+.sp-industries strong{display:block;margin-top:10px;font-family:"Playfair Display",serif;font-size:clamp(20px,2.6vw,28px);letter-spacing:0;text-transform:none;color:var(--sp-navy);font-weight:700}
+@media(max-width:760px){
+  .sp-whatsapp{left:14px;bottom:96px;height:52px;padding:0 12px}
+  .sp-whatsapp svg{width:28px;height:28px}
+  .sp-footer-trust{gap:8px 18px;font-size:12px}
+}
