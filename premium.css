@@ -113,18 +113,21 @@ body{overflow-x:hidden}
 .sp-guarantee p{margin:0;color:#46556d;line-height:1.7;max-width:760px}
 @media(max-width:700px){.sp-guarantee{flex-direction:column;align-items:flex-start;padding:28px}}
 
-/* ---------- Booking picker ---------- */
-.sp-book{display:grid;grid-template-columns:1fr 1fr;gap:36px;background:#fff;border:1px solid var(--sp-line);border-radius:28px;padding:40px;box-shadow:0 26px 52px rgba(15,26,53,.1)}
+/* ---------- Calendly booking embed ---------- */
+.sp-book{background:#fff;border:1px solid var(--sp-line);border-radius:28px;padding:40px;box-shadow:0 26px 52px rgba(15,26,53,.1)}
 .sp-book h3{font-family:"Playfair Display",serif;font-size:30px;margin:0 0 10px}
 .sp-book p{color:var(--sp-muted);line-height:1.7}
-.sp-days,.sp-times{display:flex;flex-wrap:wrap;gap:9px;margin:14px 0 20px}
-.sp-chip{border:1px solid var(--sp-line);background:#fbfcff;border-radius:999px;padding:10px 16px;font-size:13px;font-weight:700;cursor:pointer;transition:all .18s ease;color:#33415c}
-.sp-chip:hover{border-color:var(--sp-blue);color:var(--sp-blue)}
-.sp-chip.sel{background:var(--sp-navy);color:#fff;border-color:var(--sp-navy)}
-.sp-book label{font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--sp-muted)}
-.sp-book-summary{background:#f5f8ff;border:1px dashed #b9cbf5;border-radius:16px;padding:16px 18px;font-size:14px;color:#33415c;margin-bottom:18px;line-height:1.6}
-.sp-package-note{display:none;background:#f4f9d8;border:1px solid #dfe8b8;border-radius:14px;padding:13px 16px;font-size:14px;font-weight:700;color:var(--sp-navy);margin-bottom:18px}
-@media(max-width:860px){.sp-book{grid-template-columns:1fr;padding:28px}}
+.sp-book-intro{max-width:720px}
+.sp-package-note{display:none;background:#f4f9d8;border:1px solid #dfe8b8;border-radius:14px;padding:13px 16px;font-size:14px;font-weight:700;color:var(--sp-navy);margin:18px 0 0}
+.sp-cal-wrap{margin-top:26px;border:1px solid var(--sp-line);border-radius:20px;overflow:hidden;background:#fff}
+.sp-cal-wrap .calendly-inline-widget{min-width:280px;height:700px}
+.sp-cal-fallback{font-size:13px;margin:16px 0 0}
+.sp-cal-fallback a{color:var(--sp-blue);font-weight:800}
+@media(max-width:700px){.sp-book{padding:24px 16px}.sp-cal-wrap .calendly-inline-widget{height:880px}}
+/* Contact page: single-column intro now the embed lives in Request-audit */
+.contact-grid{grid-template-columns:1fr!important}
+.contact-intro{position:static!important}
+@media(min-width:861px){.contact-methods{grid-template-columns:1fr 1fr}}
 
 /* ---------- FAQ accordion polish ---------- */
 .faq details,.faq-list details{border:1px solid var(--sp-line);border-radius:16px;margin-bottom:12px;background:#fff;overflow:hidden}

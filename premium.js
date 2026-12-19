@@ -37,47 +37,20 @@ if(vid&&"IntersectionObserver" in window){
     if(!e.isIntersecting&&!vid.paused)vid.pause();});},{threshold:.25}).observe(vid);
 }
 
-/* Booking picker -> ready-to-send email request */
-document.querySelectorAll(".sp-book").forEach(function(book){
-  var daysBox=book.querySelector(".sp-days"),timesBox=book.querySelector(".sp-times"),
-      summary=book.querySelector(".sp-book-summary"),send=book.querySelector(".sp-book-send"),
-      note=book.querySelector(".sp-package-note");
+/* Calendly embed: show selected package + tag booking with it */
+(function(){
   var pkg=new URLSearchParams(location.search).get("package")||"";
-  if(pkg&&note){note.style.display="block";
-    note.textContent="Selected package: "+pkg+" — it will be included in your email.";}
-  var selDay="",selTime="",fmt={weekday:"short",day:"numeric",month:"short"};
-  for(var d=1;d<=7;d++){
-    var date=new Date();date.setDate(date.getDate()+d);
-    if(date.getDay()===0)continue;
-    (function(date){
-      var label=date.toLocaleDateString("en-GB",fmt);
-      var chip=document.createElement("button");chip.type="button";chip.className="sp-chip";chip.textContent=label;
-      chip.addEventListener("click",function(){
-        daysBox.querySelectorAll(".sp-chip").forEach(function(c){c.classList.remove("sel");});
-        chip.classList.add("sel");selDay=label+" "+date.getFullYear();update();});
-      daysBox.appendChild(chip);
-    })(date);
-  }
-  ["10:00 AM","12:00 PM","2:00 PM","4:00 PM","6:00 PM"].forEach(function(t){
-    var chip=document.createElement("button");chip.type="button";chip.className="sp-chip";chip.textContent=t;
-    chip.addEventListener("click",function(){
-      timesBox.querySelectorAll(".sp-chip").forEach(function(c){c.classList.remove("sel");});
-      chip.classList.add("sel");selTime=t;update();});
-    timesBox.appendChild(chip);
+  if(!pkg)return;
+  document.querySelectorAll(".sp-package-note").forEach(function(note){
+    note.style.display="block";
+    note.textContent="Selected package: "+pkg+" — book your audit below and mention it on the call.";
   });
-  function update(){
-    if(selDay&&selTime){
-      summary.innerHTML="You picked <b>"+selDay+" at "+selTime+" (Lagos · WAT)</b>. "+
-        "Tap below and a ready-to-send email opens — Samuel confirms by reply.";
-      var subject="Free systems audit request — "+selDay+" "+selTime;
-      var body="Hi Samuel,\n\nI would like to book a free systems audit on "+selDay+
-        " at "+selTime+" (Lagos · WAT)."+(pkg?"\n\nPackage I am interested in: "+pkg:"")+
-        "\n\nMy business:\nCurrent setup:\nBiggest lead follow-up problem:\n\nThanks.";
-      send.href="mailto:"+EMAIL+"?subject="+encodeURIComponent(subject)+
-        "&body="+encodeURIComponent(body);
-    }
-  }
-});
+  document.querySelectorAll(".calendly-inline-widget").forEach(function(w){
+    var u=w.getAttribute("data-url");
+    if(u&&u.indexOf("utm_content=")===-1)
+      w.setAttribute("data-url",u+"&utm_source=website&utm_content="+encodeURIComponent(pkg));
+  });
+})();
 
 /* FAQ: one open at a time */
 document.querySelectorAll(".faq details,.faq-list details").forEach(function(det){
